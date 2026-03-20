@@ -1,0 +1,20 @@
+# Standard R ignores
+.Rhistory
+.Rapp.history
+.RData
+.RDataTmp
+.Ruserdata
+.Rproj.user/
+*.utf8.md
+*.knit.md
+*_cache/
+cache/
+httr-oauth
+.Renviron
+docs/
+rsconnect/
+vignettes/*.html
+vignettes/*.pdf
+
+# renv library
+renv/library/
